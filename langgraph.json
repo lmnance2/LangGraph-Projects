@@ -1,0 +1,5 @@
+{
+  "dependencies": ["."],
+  "graphs": { "chat": "./smoke_test_agent.py:graph" },
+  "env": ".env"
+}
