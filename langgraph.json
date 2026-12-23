@@ -1,5 +1,5 @@
 {
   "dependencies": ["."],
-  "graphs": { "chat": "./smoke_test_agent.py:graph" },
+  "graphs": { "test": "./smoke_test_agent.py:graph",  "ticket_router": "./ticket_triage_router.py:graph"}, 
   "env": ".env"
 }
